@@ -1,0 +1,23 @@
+﻿# Dependencias
+node_modules/
+**/node_modules/
+
+# Lockfiles
+package-lock.json
+**/package-lock.json
+
+# Dumps de migracion
+migration_data*.sql
+**/migration_data*.sql
+
+# Secretos y basura
+.env
+*.env
+*.bak
+__pycache__/
+venv/
+.venv/
+dist/
+dist-electron/
+*.db
+

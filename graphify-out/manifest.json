@@ -1,0 +1,398 @@
+{
+  "valeecokies-main/backend/app/api/__init__.py": {
+    "mtime": 1796618818.0061865,
+    "seen": 1797457484.4161289,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "valeecokies-main/backend/app/api/auth.py": {
+    "mtime": 1796618818.0141203,
+    "seen": 1797457484.416131,
+    "ast_hash": "f2dcdc98ce1dcc490a30dce16e9273a4",
+    "semantic_hash": "f2dcdc98ce1dcc490a30dce16e9273a4"
+  },
+  "valeecokies-main/backend/app/api/cash_register_router.py": {
+    "mtime": 1796618818.0211582,
+    "seen": 1797457484.4161334,
+    "ast_hash": "04683c87e7ed07f95a47d5686c249749",
+    "semantic_hash": "04683c87e7ed07f95a47d5686c249749"
+  },
+  "valeecokies-main/backend/app/api/customers.py": {
+    "mtime": 1796618818.028898,
+    "seen": 1797457484.416136,
+    "ast_hash": "7abf84e8f46ce6aeae81be4742778e52",
+    "semantic_hash": "7abf84e8f46ce6aeae81be4742778e52"
+  },
+  "valeecokies-main/backend/app/api/deps.py": {
+    "mtime": 1796618818.0369256,
+    "seen": 1797457484.4161394,
+    "ast_hash": "c5efcac8d11bdac1cdaf8398765af5e9",
+    "semantic_hash": "c5efcac8d11bdac1cdaf8398765af5e9"
+  },
+  "valeecokies-main/backend/app/api/pos_router.py": {
+    "mtime": 1796618818.043959,
+    "seen": 1797457484.4161417,
+    "ast_hash": "1273a403683587b63abb8a898fa1a80d",
+    "semantic_hash": "1273a403683587b63abb8a898fa1a80d"
+  },
+  "valeecokies-main/backend/app/api/products.py": {
+    "mtime": 1796618818.052982,
+    "seen": 1797457484.4161444,
+    "ast_hash": "3c1d7211d0d392709b242935eb08f322",
+    "semantic_hash": "3c1d7211d0d392709b242935eb08f322"
+  },
+  "valeecokies-main/backend/app/api/sales.py": {
+    "mtime": 1796618818.058983,
+    "seen": 1797457484.416147,
+    "ast_hash": "1365e114560f75563cdc337912095dcd",
+    "semantic_hash": "1365e114560f75563cdc337912095dcd"
+  },
+  "valeecokies-main/backend/app/core/config.py": {
+    "mtime": 1796618818.07499,
+    "seen": 1797457484.4161491,
+    "ast_hash": "0fde1bff32d4edaeeec66aedc80eeab5",
+    "semantic_hash": "0fde1bff32d4edaeeec66aedc80eeab5"
+  },
+  "valeecokies-main/backend/app/core/database.py": {
+    "mtime": 1796618818.0837038,
+    "seen": 1797457484.4161515,
+    "ast_hash": "e8fb90190b5b764aeaad6c86cb73c803",
+    "semantic_hash": "e8fb90190b5b764aeaad6c86cb73c803"
+  },
+  "valeecokies-main/backend/app/core/security.py": {
+    "mtime": 1796618818.0909293,
+    "seen": 1797457484.4161537,
+    "ast_hash": "212ddfe501d31eafbe38e038d0e2e99d",
+    "semantic_hash": "212ddfe501d31eafbe38e038d0e2e99d"
+  },
+  "valeecokies-main/backend/app/models/__init__.py": {
+    "mtime": 1796618818.1089506,
+    "seen": 1797457484.4161565,
+    "ast_hash": "fb8a3a73830c372317e18f00d9c47303",
+    "semantic_hash": "fb8a3a73830c372317e18f00d9c47303"
+  },
+  "valeecokies-main/backend/app/models/cash_register.py": {
+    "mtime": 1796618818.117595,
+    "seen": 1797457484.4161587,
+    "ast_hash": "da9fd74b57a020771f0c85d7fb5b0f58",
+    "semantic_hash": "da9fd74b57a020771f0c85d7fb5b0f58"
+  },
+  "valeecokies-main/backend/app/models/customer.py": {
+    "mtime": 1796618818.1251009,
+    "seen": 1797457484.4161613,
+    "ast_hash": "81848b9f5905019f26357d2854592c2a",
+    "semantic_hash": "81848b9f5905019f26357d2854592c2a"
+  },
+  "valeecokies-main/backend/app/models/product.py": {
+    "mtime": 1796618818.1323135,
+    "seen": 1797457484.4161637,
+    "ast_hash": "30f9f67379e036f507459b8fb35d64f5",
+    "semantic_hash": "30f9f67379e036f507459b8fb35d64f5"
+  },
+  "valeecokies-main/backend/app/models/sale.py": {
+    "mtime": 1796618818.1413033,
+    "seen": 1797457484.416167,
+    "ast_hash": "c5b36d19b22f986a58c51f765f26b82e",
+    "semantic_hash": "c5b36d19b22f986a58c51f765f26b82e"
+  },
+  "valeecokies-main/backend/app/models/user.py": {
+    "mtime": 1796618818.1503434,
+    "seen": 1797457484.4161694,
+    "ast_hash": "62caf2dcafddc6af8eaf463ea6edc05e",
+    "semantic_hash": "62caf2dcafddc6af8eaf463ea6edc05e"
+  },
+  "valeecokies-main/backend/app/schemas/__init__.py": {
+    "mtime": 1796618818.167561,
+    "seen": 1797457484.4161718,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "valeecokies-main/backend/app/schemas/cash_register.py": {
+    "mtime": 1796618818.1755557,
+    "seen": 1797457484.4161747,
+    "ast_hash": "989801343987f4d83f4d117c289f0275",
+    "semantic_hash": "989801343987f4d83f4d117c289f0275"
+  },
+  "valeecokies-main/backend/app/schemas/customer.py": {
+    "mtime": 1796618818.1854992,
+    "seen": 1797457484.416178,
+    "ast_hash": "3cde352e051679ffc7ff852de615b972",
+    "semantic_hash": "3cde352e051679ffc7ff852de615b972"
+  },
+  "valeecokies-main/backend/app/schemas/product.py": {
+    "mtime": 1796618818.193047,
+    "seen": 1797457484.4161801,
+    "ast_hash": "33a2cbfef158e51f5eb6a787d34e9591",
+    "semantic_hash": "33a2cbfef158e51f5eb6a787d34e9591"
+  },
+  "valeecokies-main/backend/app/schemas/sale.py": {
+    "mtime": 1796618818.2027068,
+    "seen": 1797457484.4161828,
+    "ast_hash": "86ac4deb4074c3a5bc240b877087d958",
+    "semantic_hash": "86ac4deb4074c3a5bc240b877087d958"
+  },
+  "valeecokies-main/backend/app/schemas/user.py": {
+    "mtime": 1796618818.2121916,
+    "seen": 1797457484.4161854,
+    "ast_hash": "606742a500ba2f8eb799a537349b9b18",
+    "semantic_hash": "606742a500ba2f8eb799a537349b9b18"
+  },
+  "valeecokies-main/backend/app/services/__init__.py": {
+    "mtime": 1796618818.2288578,
+    "seen": 1797457484.4161878,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "valeecokies-main/backend/app/services/cash_register_service.py": {
+    "mtime": 1796618818.23905,
+    "seen": 1797457484.4161901,
+    "ast_hash": "d03ed0abdd27f0ca03e5e29aceb30ba8",
+    "semantic_hash": "d03ed0abdd27f0ca03e5e29aceb30ba8"
+  },
+  "valeecokies-main/backend/app/services/customer_service.py": {
+    "mtime": 1796618818.2460666,
+    "seen": 1797457484.4161925,
+    "ast_hash": "69dab5b28a7a415cd74b7adb31e160e9",
+    "semantic_hash": "69dab5b28a7a415cd74b7adb31e160e9"
+  },
+  "valeecokies-main/backend/app/services/product_service.py": {
+    "mtime": 1796618818.26305,
+    "seen": 1797457484.4161975,
+    "ast_hash": "38db7b8bc82c31b4f2b4595ed9802716",
+    "semantic_hash": "38db7b8bc82c31b4f2b4595ed9802716"
+  },
+  "valeecokies-main/backend/app/services/sale_service.py": {
+    "mtime": 1796618818.2720556,
+    "seen": 1797457484.4162,
+    "ast_hash": "ffadd96ce5637688749c4bf770cb21cb",
+    "semantic_hash": "ffadd96ce5637688749c4bf770cb21cb"
+  },
+  "valeecokies-main/backend/init_db.py": {
+    "mtime": 1796618817.8955865,
+    "seen": 1797457484.4162025,
+    "ast_hash": "e891abe527d2b6614712911b186162a5",
+    "semantic_hash": "e891abe527d2b6614712911b186162a5"
+  },
+  "valeecokies-main/backend/main.py": {
+    "mtime": 1796618817.903626,
+    "seen": 1797457484.4162054,
+    "ast_hash": "b2edf7b83deb9f4d995f3d9b9c29c762",
+    "semantic_hash": "b2edf7b83deb9f4d995f3d9b9c29c762"
+  },
+  "valeecokies-main/backend/scripts/backup.py": {
+    "mtime": 1796618817.7737117,
+    "seen": 1797457484.4162076,
+    "ast_hash": "0b6569466c632745c128ba95d58f06ae",
+    "semantic_hash": "0b6569466c632745c128ba95d58f06ae"
+  },
+  "valeecokies-main/backend/scripts/check_db_users.py": {
+    "mtime": 1796619864.0182889,
+    "seen": 1797457484.41621,
+    "ast_hash": "a08c868c3f083153bfab287217ae4f41",
+    "semantic_hash": "a08c868c3f083153bfab287217ae4f41"
+  },
+  "valeecokies-main/backend/scripts/crear_admin.py": {
+    "mtime": 1796619864.0211246,
+    "seen": 1797457484.4162126,
+    "ast_hash": "25ee98f162fe0a5ff3daf68fe2fd4a3e",
+    "semantic_hash": "25ee98f162fe0a5ff3daf68fe2fd4a3e"
+  },
+  "valeecokies-main/docker-compose.yml": {
+    "mtime": 1796618817.7856996,
+    "seen": 1797457484.4162526,
+    "ast_hash": "7a00385bc395626b7ddfefbaa2e41bfd",
+    "semantic_hash": "7a00385bc395626b7ddfefbaa2e41bfd"
+  },
+  "valeecokies-main/frontend/electron/main.js": {
+    "mtime": 1796618818.4042099,
+    "seen": 1797457484.4162552,
+    "ast_hash": "ad1d7638b7d40b13e45b987a0646000f",
+    "semantic_hash": "ad1d7638b7d40b13e45b987a0646000f"
+  },
+  "valeecokies-main/frontend/electron/preload.js": {
+    "mtime": 1796618818.4112332,
+    "seen": 1797457484.4162574,
+    "ast_hash": "b63314fdb99c986969fe13f911b2d56d",
+    "semantic_hash": "b63314fdb99c986969fe13f911b2d56d"
+  },
+  "valeecokies-main/frontend/package.json": {
+    "mtime": 1796618818.3492033,
+    "seen": 1797457484.4162595,
+    "ast_hash": "15e783498ceccd4cd0f73d1085ef6ffc",
+    "semantic_hash": "15e783498ceccd4cd0f73d1085ef6ffc"
+  },
+  "valeecokies-main/frontend/postcss.config.mjs": {
+    "mtime": 1796618818.3573327,
+    "seen": 1797457484.4162621,
+    "ast_hash": "470cfd3ee10fbff840b377e769485f3e",
+    "semantic_hash": "470cfd3ee10fbff840b377e769485f3e"
+  },
+  "valeecokies-main/frontend/src/App.jsx": {
+    "mtime": 1797459616.4556744,
+    "seen": 1797460053.1485941,
+    "ast_hash": "dfd6573d64b9574a139cca2d2ad60a5a",
+    "semantic_hash": "dfd6573d64b9574a139cca2d2ad60a5a"
+  },
+  "valeecokies-main/frontend/src/components/ErrorBoundary.jsx": {
+    "mtime": 1796618818.5649745,
+    "seen": 1797457484.4162729,
+    "ast_hash": "9a96b126ad3c9e550cecb3e0d443a249",
+    "semantic_hash": "9a96b126ad3c9e550cecb3e0d443a249"
+  },
+  "valeecokies-main/frontend/src/context/AuthContext.jsx": {
+    "mtime": 1796618818.6174212,
+    "seen": 1797457484.4162834,
+    "ast_hash": "203ad5d14d14f7135acc57846f1e1942",
+    "semantic_hash": "203ad5d14d14f7135acc57846f1e1942"
+  },
+  "valeecokies-main/frontend/src/index.css": {
+    "mtime": 1796618818.5081296,
+    "seen": 1797457484.4162858,
+    "ast_hash": "887d77c54920d4b062e8bc22677f8f17",
+    "semantic_hash": "887d77c54920d4b062e8bc22677f8f17"
+  },
+  "valeecokies-main/frontend/src/main.jsx": {
+    "mtime": 1796618818.5231287,
+    "seen": 1797457484.4162881,
+    "ast_hash": "510f68ad36910a5f3775b4216373d4c6",
+    "semantic_hash": "510f68ad36910a5f3775b4216373d4c6"
+  },
+  "valeecokies-main/frontend/src/services/api.js": {
+    "mtime": 1796618818.642294,
+    "seen": 1797457484.4162903,
+    "ast_hash": "7ca052ca9b278137665699eccc5d3d89",
+    "semantic_hash": "7ca052ca9b278137665699eccc5d3d89"
+  },
+  "valeecokies-main/frontend/tailwind.config.js": {
+    "mtime": 1796618818.3692167,
+    "seen": 1797457484.4162931,
+    "ast_hash": "aa0f4e81c239cce3982de7899f405cb4",
+    "semantic_hash": "aa0f4e81c239cce3982de7899f405cb4"
+  },
+  "valeecokies-main/frontend/vite.config.mjs": {
+    "mtime": 1796618818.3890786,
+    "seen": 1797457484.4162955,
+    "ast_hash": "1d93a2d5bfaa69e63e833cf9d35328ab",
+    "semantic_hash": "1d93a2d5bfaa69e63e833cf9d35328ab"
+  },
+  "valeecokies-main/README.md": {
+    "mtime": 1796618817.7654638,
+    "seen": 1797457484.4163024,
+    "ast_hash": "43a7e69657994d77013deabbbf7a35a4",
+    "semantic_hash": "43a7e69657994d77013deabbbf7a35a4"
+  },
+  "valeecokies-main/backend/requirements.txt": {
+    "mtime": 1796618817.9442134,
+    "seen": 1797457484.4163067,
+    "ast_hash": "424fcf73eeab92deb9216f00a83787f3",
+    "semantic_hash": "424fcf73eeab92deb9216f00a83787f3"
+  },
+  "valeecokies-main/frontend/index.html": {
+    "mtime": 1796618818.3187554,
+    "seen": 1797457484.4163089,
+    "ast_hash": "21cf3349ffdea35aae2b07cd0c905be8",
+    "semantic_hash": "21cf3349ffdea35aae2b07cd0c905be8"
+  },
+  "valeecokies-main/frontend/public/logo.png": {
+    "mtime": 1796618818.446288,
+    "seen": 1797457484.4163134,
+    "ast_hash": "c71db0a0299a4ed23c2af9b45ab82c97",
+    "semantic_hash": "c71db0a0299a4ed23c2af9b45ab82c97"
+  },
+  "valeecokies-main/backend/app/__init__.py": {
+    "mtime": 1797459723.2707362,
+    "seen": 1797460053.1483603,
+    "ast_hash": "81051bcc2cf1bedf378224b0a93e2877",
+    "semantic_hash": "81051bcc2cf1bedf378224b0a93e2877"
+  },
+  "valeecokies-main/backend/app/core/__init__.py": {
+    "mtime": 1797459723.4116263,
+    "seen": 1797460053.148425,
+    "ast_hash": "81051bcc2cf1bedf378224b0a93e2877",
+    "semantic_hash": "81051bcc2cf1bedf378224b0a93e2877"
+  },
+  "valeecokies-main/backend/tests/manual/test_api.py": {
+    "mtime": 1796618817.954506,
+    "seen": 1797460053.1485558,
+    "ast_hash": "ed14dd7169d5f65c43d49c0c139c657e",
+    "semantic_hash": "ed14dd7169d5f65c43d49c0c139c657e"
+  },
+  "valeecokies-main/backend/tests/manual/test_sales.py": {
+    "mtime": 1797459723.5031464,
+    "seen": 1797460053.1485624,
+    "ast_hash": "1c67f874e4e215876c401b2f237decd4",
+    "semantic_hash": "1c67f874e4e215876c401b2f237decd4"
+  },
+  "valeecokies-main/backend/tests/manual/test_summary.py": {
+    "mtime": 1797459723.537445,
+    "seen": 1797460053.1485667,
+    "ast_hash": "da5874920a2c72e680755240b2d8bd42",
+    "semantic_hash": "da5874920a2c72e680755240b2d8bd42"
+  },
+  "valeecokies-main/frontend/src/pages/CashRegister.jsx": {
+    "mtime": 1796618818.5395653,
+    "seen": 1797460053.1486187,
+    "ast_hash": "7b4eb25e0894beac2ba15c3274627394",
+    "semantic_hash": "7b4eb25e0894beac2ba15c3274627394"
+  },
+  "valeecokies-main/frontend/src/pages/Customers.jsx": {
+    "mtime": 1796618818.5475483,
+    "seen": 1797460053.1486225,
+    "ast_hash": "a932f0e11611caa13613eb5b3038813b",
+    "semantic_hash": "a932f0e11611caa13613eb5b3038813b"
+  },
+  "valeecokies-main/frontend/src/pages/Dashboard.jsx": {
+    "mtime": 1796618818.5578706,
+    "seen": 1797460053.1486259,
+    "ast_hash": "b208c0353c9018a6ecdb8042b2085b80",
+    "semantic_hash": "b208c0353c9018a6ecdb8042b2085b80"
+  },
+  "valeecokies-main/frontend/src/pages/Login.jsx": {
+    "mtime": 1796618818.5729036,
+    "seen": 1797460053.1486294,
+    "ast_hash": "48d7940b967240a28a245681a1af6f3a",
+    "semantic_hash": "48d7940b967240a28a245681a1af6f3a"
+  },
+  "valeecokies-main/frontend/src/pages/POS.jsx": {
+    "mtime": 1796618818.5814202,
+    "seen": 1797460053.1486342,
+    "ast_hash": "0f39c4982d2fd0bd51aef6563660c363",
+    "semantic_hash": "0f39c4982d2fd0bd51aef6563660c363"
+  },
+  "valeecokies-main/frontend/src/pages/Products.jsx": {
+    "mtime": 1796618818.590452,
+    "seen": 1797460053.1486373,
+    "ast_hash": "903f579cebef45145da0100e2958b98a",
+    "semantic_hash": "903f579cebef45145da0100e2958b98a"
+  },
+  "valeecokies-main/frontend/src/pages/Reports.jsx": {
+    "mtime": 1796618818.598449,
+    "seen": 1797460053.148641,
+    "ast_hash": "f137efcb1892784ca009fa5f661c92ca",
+    "semantic_hash": "f137efcb1892784ca009fa5f661c92ca"
+  },
+  "valeecokies-main/docs/DESPLIEGUE.md": {
+    "mtime": 1796618817.7419515,
+    "seen": 1797460053.1486776,
+    "ast_hash": "d5e2fe2b257e016ef4fb47b385c76cf1",
+    "semantic_hash": "d5e2fe2b257e016ef4fb47b385c76cf1"
+  },
+  "valeecokies-main/docs/GUIA_FASE1.md": {
+    "mtime": 1796618817.755925,
+    "seen": 1797460053.1486814,
+    "ast_hash": "1776c8adcee6f9edb76d61868cb25c68",
+    "semantic_hash": "1776c8adcee6f9edb76d61868cb25c68"
+  },
+  "valeecokies-main/docs/ROADMAP.md": {
+    "mtime": 1796619869.5009823,
+    "seen": 1797460053.148686,
+    "ast_hash": "55e6d65375cb4de29bc1cae4de992976",
+    "semantic_hash": "55e6d65375cb4de29bc1cae4de992976"
+  },
+  "valeecokies-main/frontend/public/avatar-default.png": {
+    "mtime": 1796618818.4616337,
+    "seen": 1797460053.1486945,
+    "ast_hash": "3f2ed6b37f56be61737eaad8ed9551fe",
+    "semantic_hash": "3f2ed6b37f56be61737eaad8ed9551fe"
+  }
+}
